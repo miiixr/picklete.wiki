@@ -36,7 +36,7 @@ Path :: /config/routes.coffee
 * [ ] 'POST /api/forgetRequest'
 * [ ] 'POST /api/resetPassword'
 
-## Other
+## **Controller
 * [ ] 'GET /api/slideshow'
 * [ ] 'GET /api/indexInfos'
 * [ ] 'GET /api/news'
